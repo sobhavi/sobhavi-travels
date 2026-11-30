@@ -85,9 +85,9 @@ export default function AndamanTripPage() {
     },
     "offers": {
       "@type": "Offer",
-      "price": "31699",
+      "price": "33299",
       "priceCurrency": "INR",
-      "priceValidUntil": "2026-11-14",
+      "priceValidUntil": "2027-01-20",
       "availability": "https://schema.org/InStock",
       "url": "https://www.sobhavitravel.com/trips/andaman-january-2027",
     },

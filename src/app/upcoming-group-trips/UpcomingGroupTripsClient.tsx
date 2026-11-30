@@ -31,7 +31,7 @@ const UPCOMING_TRIPS = [
     groupType: "Women Only · Solo Explorers",
     route: "Port Blair → Havelock → Neil Island → Port Blair",
     image: "/images/trips/andaman/hero-radhanagar.jpg",
-    earlyBirdPrice: "INR 31,699/-",
+    earlyBirdPrice: "INR 33,299/-",
     highlights: [
       "Historic Cellular Jail & Corbyn's Cove Beach",
       "Premium Catamaran cruise to Havelock Island",

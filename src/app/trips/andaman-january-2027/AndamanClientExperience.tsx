@@ -33,6 +33,8 @@ const EMAIL = "hello@sobhavitravel.com";
 export default function AndamanClientExperience() {
   const [activeFaq, setActiveFaq] = useState<number | null>(null);
   const [modalOpen, setModalOpen] = useState(false);
+  const [bookingStep, setBookingStep] = useState<"form" | "qr">("form");
+  const [copiedUpi, setCopiedUpi] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
     phone: "",
@@ -42,28 +44,12 @@ export default function AndamanClientExperience() {
     notes: ""
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const [submitted, setSubmitted] = useState(false);
-  const [paymentSuccess, setPaymentSuccess] = useState<{ id: string } | null>(null);
 
   const getWaLink = (msg: string) => {
     return `https://wa.me/${WHATSAPP_PRIMARY}?text=${encodeURIComponent(msg)}`;
   };
 
-  const loadRazorpayScript = () => {
-    return new Promise((resolve) => {
-      if (typeof window !== "undefined" && (window as any).Razorpay) {
-        resolve(true);
-        return;
-      }
-      const script = document.createElement("script");
-      script.src = "https://checkout.razorpay.com/v1/checkout.js";
-      script.onload = () => resolve(true);
-      script.onerror = () => resolve(false);
-      document.body.appendChild(script);
-    });
-  };
-
-  const handlePaymentSubmit = async (e: React.FormEvent) => {
+  const handleFormSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
     try {
@@ -78,81 +64,17 @@ export default function AndamanClientExperience() {
           destination: "Andaman Women-Only Group Trip (23-28 Jan 2027)",
           travellers: formData.travellers,
           duration: "5 Nights / 6 Days",
-          specialRequirements: `Departure City: ${formData.city}. Selected: Book Your Seat (Advance Payment ₹5,000)`,
+          specialRequirements: `Departure City: ${formData.city || "Not specified"}. Selected: Advance Seat Booking ₹5,000 via UPI QR. Early Bird Total: ₹33,299/-.`,
           experience: "Women-Only Strangers Trip"
         })
       });
-
-      // 2. Load Razorpay Standard Checkout SDK
-      const scriptLoaded = await loadRazorpayScript();
-      if (!scriptLoaded || typeof window === "undefined" || !(window as any).Razorpay) {
-        // Fallback directly to the Razorpay Payment Link
-        window.location.href = "https://rzp.io/rzp/dumm6Bj";
-        return;
-      }
-
-      // 3. Open Razorpay Checkout modal
-      const options = {
-        key: process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID || "rzp_live_U1KSN83GzfDtba",
-        amount: 500000, // 5000 in paise
-        currency: "INR",
-        name: "Sobhavi Travels",
-        description: "Book Your Seat - Advance Payment of ₹5,000 | Andaman Trip",
-        image: "https://www.sobhavitravel.com/logo.png",
-        prefill: {
-          name: formData.name,
-          email: formData.email,
-          contact: formData.phone
-        },
-        notes: {
-          trip: "Andaman Women-Only Group Trip (23-28 Jan 2027)",
-          departureCity: formData.city,
-          bookingType: "Advance Seat Booking ₹5,000"
-        },
-        theme: {
-          color: "#b8972e"
-        },
-        handler: function (response: any) {
-          const payId = response.razorpay_payment_id;
-          setPaymentSuccess({ id: payId });
-          setSubmitted(true);
-          setIsSubmitting(false);
-
-          // Update enquiry record with payment ID
-          fetch("/api/enquiries", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({
-              name: formData.name,
-              whatsapp: formData.phone,
-              email: formData.email,
-              destination: "Andaman Women-Only Group Trip (23-28 Jan 2027)",
-              specialRequirements: `✅ ADVANCE PAYMENT RECEIVED: ₹5,000. Razorpay ID: ${payId}. City: ${formData.city}`,
-              experience: "Confirmed Seat Booking"
-            })
-          });
-
-          // Open WhatsApp with confirmation
-          const waMsg = `Hi Sobhavi Travels! I have completed the ₹5,000 advance payment to reserve my seat for the Andaman Women-Only Trip (23-28 Jan 2027)!\n\nName: ${formData.name}\nWhatsApp: ${formData.phone}\nEmail: ${formData.email}\nCity: ${formData.city}\nRazorpay Payment ID: ${payId}`;
-          window.open(getWaLink(waMsg), "_blank");
-        },
-        modal: {
-          ondismiss: function () {
-            setIsSubmitting(false);
-          }
-        }
-      };
-
-      const rzpInstance = new (window as any).Razorpay(options);
-      rzpInstance.on("payment.failed", function (resp: any) {
-        alert("Payment was not completed. You can retry or use the direct payment link.");
-        setIsSubmitting(false);
-      });
-      rzpInstance.open();
+      // 2. Transition directly to Step 2: UPI QR Payment
+      setBookingStep("qr");
     } catch (err) {
       console.error(err);
-      // Fallback to direct payment link
-      window.location.href = "https://rzp.io/rzp/dumm6Bj";
+      setBookingStep("qr");
+    } finally {
+      setIsSubmitting(false);
     }
   };
 
@@ -311,7 +233,7 @@ export default function AndamanClientExperience() {
               </span>
               <span className={`${styles.specBadge} ${styles.specHighlight}`}>
                 <Award size={16} />
-                Early Bird: INR 31,699/-
+                Early Bird: INR 33,299/-
               </span>
             </div>
 
@@ -325,7 +247,10 @@ export default function AndamanClientExperience() {
             <div className={styles.heroActionGroup}>
               <button
                 type="button"
-                onClick={() => setModalOpen(true)}
+                onClick={() => {
+                  setBookingStep("form");
+                  setModalOpen(true);
+                }}
                 className={styles.btnPrimaryGold}
               >
                 <Sparkles size={18} />
@@ -596,24 +521,27 @@ export default function AndamanClientExperience() {
 
               <div className={styles.earlyBirdBanner}>
                 <div className={styles.earlyBirdPrice}>
-                  Early Bird: INR 31,699/-
+                  Early Bird: INR 33,299/-
                 </div>
                 <div className={styles.earlyBirdDeadline}>
-                  ★ Special rate locked until 14th November 2026. Limited seats available!
+                  ★ Early bird rate active · Limited seats available for Jan 2027!
                 </div>
               </div>
 
               <div style={{ marginTop: "28px", display: "flex", flexWrap: "wrap", gap: "12px" }}>
                 <button
                   type="button"
-                  onClick={() => setModalOpen(true)}
+                  onClick={() => {
+                    setBookingStep("form");
+                    setModalOpen(true);
+                  }}
                   className={styles.primaryBookBtn}
                 >
                   <Heart size={18} />
                   <span>Reserve Your Seat</span>
                 </button>
                 <a
-                  href={getWaLink("Hello! I want to book the Early Bird seat (INR 31,699) for the Andaman Women-Only Trip.")}
+                  href={getWaLink("Hello! I want to book the Early Bird seat (INR 33,299) for the Andaman Women-Only Trip.")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.secondaryWaBtn}
@@ -768,41 +696,13 @@ export default function AndamanClientExperience() {
                 ✕
               </button>
 
-              {submitted ? (
-                <div style={{ textAlign: "center", padding: "20px 0" }}>
-                  <div style={{ fontSize: "2.5rem", marginBottom: "12px" }}>🎉</div>
-                  <h3 style={{ fontSize: "1.5rem", color: "#1c1917", marginBottom: "8px" }}>
-                    {paymentSuccess ? "Seat Reserved Successfully!" : "Enquiry Received!"}
-                  </h3>
-                  {paymentSuccess && (
-                    <div style={{ background: "#f8f5ee", border: "1px solid #d4af37", borderRadius: "12px", padding: "12px 16px", marginBottom: "16px", textAlign: "left" }}>
-                      <p style={{ margin: "0 0 4px", fontSize: "0.85rem", color: "#856404", fontWeight: "700" }}>
-                        Payment ID: {paymentSuccess.id}
-                      </p>
-                      <p style={{ margin: 0, fontSize: "0.85rem", color: "#292524" }}>
-                        Advance of ₹5,000 received for <strong>{formData.name}</strong>.
-                      </p>
-                    </div>
-                  )}
-                  <p style={{ color: "#57534e", lineHeight: 1.5, marginBottom: "20px" }}>
-                    Thank you, {formData.name}! Your booking for the Andaman Women-Only Group Trip (23-28 Jan 2027) is confirmed. Our concierge sister is connecting with you on WhatsApp right away.
-                  </p>
-                  <button
-                    type="button"
-                    onClick={() => setModalOpen(false)}
-                    className={styles.btnPrimaryGold}
-                    style={{ width: "100%", justifyContent: "center" }}
-                  >
-                    Close
-                  </button>
-                </div>
-              ) : (
-                <form onSubmit={handlePaymentSubmit}>
+              {bookingStep === "form" ? (
+                <form onSubmit={handleFormSubmit}>
                   <div style={{ fontSize: "0.78rem", fontWeight: "800", color: "#b8972e", letterSpacing: "0.15em", textTransform: "uppercase", paddingRight: "32px" }}>
                     ANDAMAN · WOMEN ONLY (23–28 JAN 2027)
                   </div>
                   <h3 style={{ fontSize: "clamp(1.25rem, 4vw, 1.5rem)", color: "#1c1917", marginTop: "4px", marginBottom: "16px", lineHeight: "1.25" }}>
-                    Reserve Your Spot · Early Bird ₹31,699/-
+                    Reserve Your Spot · Early Bird ₹33,299/-
                   </h3>
 
                   <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
@@ -912,7 +812,7 @@ export default function AndamanClientExperience() {
                     }}>
                       <div>
                         <strong>Advance to Book Seat:</strong>
-                        <div style={{ fontSize: "0.75rem", color: "#78716c" }}>Remaining ₹26,699 before departure</div>
+                        <div style={{ fontSize: "0.75rem", color: "#78716c" }}>Remaining ₹28,299 before departure</div>
                       </div>
                       <div style={{ fontSize: "1.15rem", fontWeight: "800", color: "#b8972e", whiteSpace: "nowrap" }}>
                         ₹5,000
@@ -933,22 +833,154 @@ export default function AndamanClientExperience() {
                         cursor: isSubmitting ? "not-allowed" : "pointer"
                       }}
                     >
-                      {isSubmitting ? "Opening Razorpay..." : "Book Your Seat — Pay ₹5,000 Advance"}
+                      {isSubmitting ? "Proceeding..." : "Proceed to Pay ₹5,000 Advance →"}
                     </button>
-
-                    <div style={{ textAlign: "center", fontSize: "0.78rem", color: "#78716c", wordBreak: "break-word" }}>
-                      Direct link: <a href="https://rzp.io/rzp/dumm6Bj" target="_blank" rel="noopener noreferrer" style={{ color: "#b8972e", textDecoration: "underline", fontWeight: "600" }}>Pay ₹5,000 via Razorpay ↗</a>
-                    </div>
-
-                    <div style={{ textAlign: "center", fontSize: "0.78rem", color: "#78716c" }}>
-                      🔒 Secured by Razorpay · UPI, Cards, NetBanking, GPay
-                    </div>
 
                     <div style={{ textAlign: "center", fontSize: "0.78rem", color: "#78716c", marginTop: "2px" }}>
                       🔒 Zero spam. We protect your privacy. Women-only space.
                     </div>
                   </div>
                 </form>
+              ) : (
+                <div>
+                  <div style={{ fontSize: "0.78rem", fontWeight: "800", color: "#b8972e", letterSpacing: "0.15em", textTransform: "uppercase", paddingRight: "32px" }}>
+                    STEP 2: SCAN &amp; PAY ADVANCE
+                  </div>
+                  <h3 style={{ fontSize: "clamp(1.2rem, 3.8vw, 1.45rem)", color: "#1c1917", marginTop: "4px", marginBottom: "6px", lineHeight: "1.25" }}>
+                    Pay ₹5,000 to Reserve Your Seat
+                  </h3>
+                  <p style={{ fontSize: "0.82rem", color: "#57534e", marginBottom: "12px", lineHeight: 1.4 }}>
+                    Hi <strong>{formData.name || "there"}</strong>! Scan the official UPI QR code below using any UPI app to transfer the ₹5,000 advance.
+                  </p>
+
+                  {/* QR Code Container */}
+                  <div style={{
+                    background: "#ffffff",
+                    border: "1.5px solid rgba(180, 150, 100, 0.35)",
+                    borderRadius: "16px",
+                    padding: "14px 10px",
+                    textAlign: "center",
+                    boxShadow: "0 6px 20px rgba(0,0,0,0.06)",
+                    marginBottom: "12px"
+                  }}>
+                    <Image
+                      src="/images/payment/upi_qr.jpg"
+                      alt="Scan to pay ₹5,000 with any UPI app"
+                      width={280}
+                      height={280}
+                      style={{
+                        width: "100%",
+                        maxWidth: "230px",
+                        height: "auto",
+                        margin: "0 auto",
+                        display: "block",
+                        borderRadius: "12px",
+                        border: "1px solid #f1f5f9"
+                      }}
+                    />
+
+                    <div style={{ marginTop: "10px", fontSize: "0.82rem", color: "#44403c" }}>
+                      UPI ID: <strong style={{ color: "#b8972e" }}>sonujoshi353-1@oksbi</strong>
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() => {
+                        navigator.clipboard.writeText("sonujoshi353-1@oksbi");
+                        setCopiedUpi(true);
+                        setTimeout(() => setCopiedUpi(false), 2500);
+                      }}
+                      style={{
+                        marginTop: "6px",
+                        padding: "5px 14px",
+                        fontSize: "0.75rem",
+                        borderRadius: "8px",
+                        background: copiedUpi ? "#16a34a" : "rgba(184, 151, 46, 0.12)",
+                        color: copiedUpi ? "#ffffff" : "#b8972e",
+                        border: "1px solid " + (copiedUpi ? "#16a34a" : "#b8972e"),
+                        fontWeight: "700",
+                        cursor: "pointer",
+                        transition: "all 0.2s ease"
+                      }}
+                    >
+                      {copiedUpi ? "✓ Copied UPI ID" : "📋 Copy UPI ID"}
+                    </button>
+
+                    <div style={{ marginTop: "8px" }}>
+                      <a
+                        href="upi://pay?pa=sonujoshi353-1@oksbi&pn=Sonal&am=5000&cu=INR&tn=Andaman%20Trip%20Advance"
+                        style={{
+                          fontSize: "0.78rem",
+                          color: "#b8972e",
+                          fontWeight: "700",
+                          textDecoration: "underline"
+                        }}
+                      >
+                        📱 Tap to open UPI App on phone ↗
+                      </a>
+                    </div>
+                  </div>
+
+                  {/* Screenshot Callout Note */}
+                  <div style={{
+                    background: "rgba(37, 211, 102, 0.08)",
+                    border: "1px solid rgba(37, 211, 102, 0.35)",
+                    borderRadius: "12px",
+                    padding: "10px 12px",
+                    fontSize: "0.8rem",
+                    color: "#166534",
+                    marginBottom: "12px",
+                    lineHeight: 1.4
+                  }}>
+                    <strong>📸 Next Step:</strong> Please pay the ₹5,000 advance and send us the payment screenshot on WhatsApp to confirm your seat!
+                  </div>
+
+                  {/* WhatsApp Screenshot Button */}
+                  <a
+                    href={`https://wa.me/917406994752?text=${encodeURIComponent(
+                      `Hi Sobhavi Travels! I have paid the ₹5,000 advance for the Andaman Women-Only Group Trip (23-28 Jan 2027)!\n\nName: ${formData.name}\nWhatsApp: ${formData.phone}\nEmail: ${formData.email}\nCity: ${formData.city || "Not specified"}\n\nSharing my payment screenshot now!`
+                    )}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      gap: "8px",
+                      width: "100%",
+                      padding: "13px 16px",
+                      borderRadius: "12px",
+                      background: "#25D366",
+                      color: "#ffffff",
+                      fontSize: "0.92rem",
+                      fontWeight: "700",
+                      textDecoration: "none",
+                      boxShadow: "0 4px 14px rgba(37, 211, 102, 0.35)",
+                      boxSizing: "border-box",
+                      textAlign: "center"
+                    }}
+                  >
+                    <MessageCircle size={18} />
+                    <span>Send Screenshot on WhatsApp ↗</span>
+                  </a>
+
+                  <div style={{ textAlign: "center", marginTop: "10px" }}>
+                    <button
+                      type="button"
+                      onClick={() => setBookingStep("form")}
+                      style={{
+                        background: "none",
+                        border: "none",
+                        color: "#78716c",
+                        fontSize: "0.8rem",
+                        textDecoration: "underline",
+                        cursor: "pointer"
+                      }}
+                    >
+                      ← Back to edit my details
+                    </button>
+                  </div>
+                </div>
               )}
             </motion.div>
           </div>

@@ -565,7 +565,7 @@ export default function Home() {
                   <div className={styles.tripFooterRow}>
                     <div className={styles.tripPriceBox}>
                       <span className={styles.tripPriceLabel}>Early Bird Price</span>
-                      <span className={styles.tripPriceValue}>INR 31,699/-</span>
+                      <span className={styles.tripPriceValue}>INR 33,299/-</span>
                     </div>
                     <span className={styles.tripCtaPill}>
                       View Itinerary &rarr;
