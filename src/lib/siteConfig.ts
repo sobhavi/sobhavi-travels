@@ -202,7 +202,7 @@ export function getSiteConfig(): SiteConfig {
 
 const defaultHeader: HeaderConfig = {
   brandName: "SOBHAVI TRAVELS",
-  logoSubtitle: "LUXURY BESPOKE JOURNEYS",
+  logoSubtitle: "",
   phone: "+917406994752",
   whatsapp: "7406994752",
   enquireButtonText: "Enquire Now",

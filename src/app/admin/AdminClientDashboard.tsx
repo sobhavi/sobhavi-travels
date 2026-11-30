@@ -198,7 +198,7 @@ export default function AdminClientDashboard({ initialEnquiries, initialBlogs, i
   // =========================================================================
   const headerData: HeaderConfig = config.header || {
     brandName: config.company?.brandName || "SOBHAVI TRAVELS",
-    logoSubtitle: "LUXURY BESPOKE JOURNEYS",
+    logoSubtitle: "",
     phone: config.company?.phone || "+917406994752",
     whatsapp: config.company?.whatsapp || "7406994752",
     enquireButtonText: "Enquire Now",
@@ -1136,7 +1136,7 @@ export default function AdminClientDashboard({ initialEnquiries, initialBlogs, i
                   className={styles.formInput}
                   value={headerData.logoSubtitle || ''}
                   onChange={(e) => handleHeaderChange('logoSubtitle', e.target.value)}
-                  placeholder="LUXURY BESPOKE JOURNEYS"
+                  placeholder="(Optional)"
                 />
               </div>
             </div>

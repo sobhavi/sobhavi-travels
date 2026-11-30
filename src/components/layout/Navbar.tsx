@@ -152,7 +152,7 @@ export default function Navbar() {
 
   const header = config.header || {
     brandName: config.company?.brandName || "SOBHAVI TRAVELS",
-    logoSubtitle: "LUXURY BESPOKE JOURNEYS",
+    logoSubtitle: "",
     phone: config.company?.phone || "+917406994752",
     whatsapp: config.company?.whatsapp || "7406994752",
     enquireButtonText: "Enquire Now",
@@ -187,16 +187,20 @@ export default function Navbar() {
       )}
       <nav className={`${styles.navbar} ${isSolid ? styles.scrolled : ''}`} style={header.showAnnouncement && header.announcementText ? { top: '32px' } : undefined}>
         <div className={styles.navContainer}>
-          {/* Left: Dynamic Brand Logo */}
-          <Link href="/" className={styles.logo} aria-label={brandName}>
+          {/* Left: Dynamic Brand Logo (Holiday Habits Co-branding) */}
+          <Link href="/" className={styles.logo} aria-label="Holiday Habits (Formerly Sobhavi Travels)">
             <Image
-              src="/logo.png"
-              alt={brandName}
-              width={160}
-              height={70}
-              className={styles.logoImage}
+              src="/emblem_transparent_512.png"
+              alt="Holiday Habits"
+              width={42}
+              height={42}
+              className={styles.logoEmblem}
               priority
             />
+            <div className={styles.logoBrandText}>
+              <span className={styles.logoBrandTitle}>HOLIDAY HABITS</span>
+              <span className={styles.logoBrandSubtitle}>(Formerly Sobhavi Travels)</span>
+            </div>
           </Link>
 
           {/* Center: Desktop Links */}

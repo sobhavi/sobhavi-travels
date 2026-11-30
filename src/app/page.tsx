@@ -457,9 +457,15 @@ export default function Home() {
             <div className={styles.heroOverlay} />
           </div>
 
-          {/* Hero: Only ESCAPE THE ROUTINE */}
+          {/* Hero: Only ESCAPE THE ROUTINE + Rebrand Pill Badge */}
           <div className={styles.heroContent}>
             <div className={styles.heroTextContainer}>
+              <a href="#intro" className={styles.rebrandBadge} aria-label="Sobhavi Travels is now Holiday Habits">
+                <span className={styles.rebrandBadgeIcon}>✦</span>
+                <span className={styles.rebrandBadgeText}>
+                  A NEW CHAPTER: SOBHAVI TRAVELS IS NOW <strong className={styles.rebrandBadgeHighlight}>HOLIDAY HABITS</strong>
+                </span>
+              </a>
               <h1 className={styles.heroTitleLarge}>ESCAPE THE ROUTINE</h1>
             </div>
           </div>

@@ -45,9 +45,63 @@
 .logo {
   display: flex;
   align-items: center;
+  gap: 0.65rem;
   flex: 0 0 auto;
   text-decoration: none;
   line-height: 1;
+}
+
+.logoEmblem {
+  height: 40px;
+  width: 40px;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: block;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.3));
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.logo:hover .logoEmblem {
+  transform: scale(1.06);
+  filter: drop-shadow(0 0 12px rgba(184, 151, 46, 0.55));
+}
+
+.logoBrandText {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  line-height: 1.15;
+  gap: 2px;
+}
+
+.logoBrandTitle {
+  font-family: var(--font-heading, sans-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #d4af37;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.scrolled .logoBrandTitle {
+  color: #b8972e;
+}
+
+.logoBrandSubtitle {
+  font-family: var(--font-sans, sans-serif);
+  font-size: 0.55rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: rgba(255, 255, 255, 0.85);
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.scrolled .logoBrandSubtitle {
+  color: #78716c;
 }
 
 .logoImage {
@@ -267,6 +321,21 @@
 @media (max-width: 480px) {
   .navContainer {
     padding: 0 0.85rem;
+  }
+
+  .logoEmblem {
+    height: 32px;
+    width: 32px;
+  }
+
+  .logoBrandTitle {
+    font-size: 0.95rem;
+    letter-spacing: 0.08em;
+  }
+
+  .logoBrandSubtitle {
+    font-size: 0.48rem;
+    letter-spacing: 0.1em;
   }
 
   .logoImage {
