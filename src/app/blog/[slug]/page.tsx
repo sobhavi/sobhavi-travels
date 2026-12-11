@@ -170,7 +170,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     rel="noopener noreferrer"
                     className={styles.waSpecialistBtn}
                   >
-                    WhatsApp Concierge Desk
+                    Chat on WhatsApp
                   </a>
                 </div>
               </aside>

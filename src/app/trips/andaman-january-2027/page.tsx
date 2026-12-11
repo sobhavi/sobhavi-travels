@@ -5,18 +5,18 @@ import styles from "./page.module.css";
 import AndamanClientExperience from "./AndamanClientExperience";
 
 export const metadata: Metadata = {
-  title: "Andaman Women Only Group Trip January 2027 | Sobhavi Travels",
+  title: "Andaman Women Only Group Trip January 2027 | Holiday Habits",
   description:
     "Come solo. Leave with island sisters. Experience 6 unforgettable days across Port Blair, Havelock & Neil Island on this exclusive women-only group trip from 23–28 January 2027.",
   alternates: {
     canonical: "https://www.sobhavitravel.com/trips/andaman-january-2027",
   },
   openGraph: {
-    title: "Andaman Women Only Group Trip January 2027 | Sobhavi Travels",
+    title: "Andaman Women Only Group Trip January 2027 | Holiday Habits",
     description:
       "A women-only strangers trip to the Andaman Islands (23–28 Jan 2027). Radhanagar sunsets, Elephanta semi-submarine cruise, Neil Island corals and sisterhood.",
     url: "https://www.sobhavitravel.com/trips/andaman-january-2027",
-    siteName: "Sobhavi Travels",
+    siteName: "Holiday Habits (Formerly Sobhavi Travels)",
     images: [
       {
         url: "/images/trips/andaman/hero-radhanagar.jpg",

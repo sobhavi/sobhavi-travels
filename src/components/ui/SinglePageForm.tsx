@@ -532,7 +532,7 @@ export default function SinglePageForm({ initialDestination = "", initialService
                 <div>Kalyanagar, Babusapalya,</div>
                 <div>Bengaluru 560043, Karnataka, India</div>
                 <div style={{ marginTop: '5px', fontSize: '0.82rem', color: '#64748b' }}>
-                  <em>(Digital Concierge &middot; Consultations via Video Call &amp; WhatsApp)</em>
+                  <em>(Online Consultations via Video Call &amp; WhatsApp)</em>
                 </div>
               </div>
             </div>
@@ -549,7 +549,7 @@ export default function SinglePageForm({ initialDestination = "", initialService
               <div className={styles.cardTitle}>Office hours</div>
               <div className={styles.addressBlock}>
                 <div>Monday–Saturday: 12:00 PM – 9:00 PM (IST)</div>
-                <div>Sunday: Closed | WhatsApp Concierge Available</div>
+                <div>Sunday: Closed | WhatsApp Support Available</div>
               </div>
             </div>
           </div>

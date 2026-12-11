@@ -271,7 +271,7 @@ export default function Navbar() {
                     rel="noopener noreferrer"
                     className={styles.mobileWaBtn}
                   >
-                    WhatsApp Concierge
+                    Chat on WhatsApp
                   </a>
                 </div>
               </div>

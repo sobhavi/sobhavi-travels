@@ -73,7 +73,7 @@ export default function NotFound() {
               className="btn-outline"
               style={{ padding: '0.9rem 2rem', fontSize: '0.9rem', color: '#1c1917', borderColor: 'rgba(28, 25, 23, 0.4)' }}
             >
-              WhatsApp Concierge
+              Chat on WhatsApp
             </a>
           </div>
 

@@ -18,7 +18,7 @@ export default function EnquirePage() {
         <div className={styles.hero}>
           <div className={`container ${styles.heroContent}`}>
             <span className={styles.badge} style={{ color: '#d4af37', fontSize: '0.78rem', letterSpacing: '0.15em', fontWeight: 700, textTransform: 'uppercase', display: 'block', marginBottom: '0.75rem' }}>
-              TAILOR-MADE CONCIERGE
+              CUSTOM TRIP PLANNING
             </span>
             <h1 className={styles.title}>Let’s plan your next escape.</h1>
             <p className={styles.subtitle}>

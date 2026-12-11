@@ -1322,7 +1322,7 @@ export const LEISURE_DESTINATIONS: LeisureDestination[] = [
       { name: "Marina Bay Sands & SkyPark", tagline: "Iconic Rooftop Infinity Pool & Bay Panorama", image: "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?q=80&w=800&auto=format&fit=crop", highlights: ["57th-floor infinity pool overlooking the skyline", "Observation deck views", "Spectra nightly light and water fountain show"] },
       { name: "Gardens by the Bay", tagline: "Futuristic Supertree Grove & Cloud Forest", image: "https://images.unsplash.com/photo-1506351421178-63b52a2d2562?q=80&w=800&auto=format&fit=crop", highlights: ["115-foot indoor waterfall inside Cloud Forest dome", "Supertree Observatory and OCBC Skyway walk", "Flower Dome world's largest glass greenhouse"] },
       { name: "Sentosa Island", tagline: "Island Playground & Universal Studios", image: "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?q=80&w=800&auto=format&fit=crop", highlights: ["Universal Studios Singapore VIP tour", "S.E.A. Aquarium 100,000 marine animals", "Tanjong and Palawan white sand beach clubs"] },
-      { name: "Orchard Road", tagline: "Asia's Premier Luxury Shopping Avenue", image: "https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=800&auto=format&fit=crop", highlights: ["ION Orchard and Paragon flagship fashion boutiques", "Chic afternoon tea lounges", "Tax-free shopping concierge"] },
+      { name: "Orchard Road", tagline: "Asia's Premier Luxury Shopping Avenue", image: "https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=800&auto=format&fit=crop", highlights: ["ION Orchard and Paragon flagship fashion boutiques", "Chic afternoon tea lounges", "Tax-free shopping assistance"] },
       { name: "Chinatown & Little India", tagline: "Vibrant Heritage, Temples & Street Gastronomy", image: "https://images.unsplash.com/photo-1565967511849-76a60a516170?q=80&w=800&auto=format&fit=crop", highlights: ["Buddha Tooth Relic Temple architecture", "Sri Mariamman oldest Hindu shrine in Singapore", "Michelin-starred street food stalls at Maxwell"] }
     ],
     signatureExperiences: [
@@ -1585,7 +1585,7 @@ export const LEISURE_DESTINATIONS: LeisureDestination[] = [
       { name: "Santorini & Greek Islands", tagline: "White-Washed Caldera & Oia Sunsets", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=800&auto=format&fit=crop", highlights: ["Cliff-carved infinity pool cave suites in Oia", "Private catamaran sunset cruise in the volcanic caldera", "Mykonos cosmopolitan beach club life"] }
     ],
     signatureExperiences: [
-      "Board the Excellence Class of the Glacier Express across the Swiss Alps with personal concierge and 5-course wine pairing",
+      "Board the Excellence Class of the Glacier Express across the Swiss Alps with dedicated onboard service and 5-course wine pairing",
       "Private after-hours tour of the Palace of Versailles or the Louvre Museum with a senior art curator",
       "Private vintage Riva motorboat charter along the Amalfi Coast and around the island of Capri",
       "Helicopter transfer from Nice Airport directly to your Monte Carlo palace hotel during the Grand Prix season"

@@ -369,7 +369,7 @@ export const featuredDestinations: Destination[] = [
     "article": {
       "intro": "Switzerland represents the pinnacle of alpine luxury, where dramatic natural grandeur meets flawless Swiss craftsmanship.",
       "body": [
-        "Board the Glacier Express in Excellence Class, where concierge service, multi-course fine dining, and floor-to-ceiling panoramic windows frame snow-blanketed passes and towering granite spires. In St. Moritz and Gstaad, five-star heritage hotels pamper discerning guests with Michelin-starred cuisine and private ski butlers.",
+        "Board the Glacier Express in Excellence Class, where onboard service, multi-course fine dining, and floor-to-ceiling panoramic windows frame snow-blanketed passes and towering granite spires. In St. Moritz and Gstaad, five-star heritage hotels pamper discerning guests with Michelin-starred cuisine and private ski butlers.",
         "In the summer, alpine meadows come alive with wildflowers, cowbells chime across green valleys, and pristine turquoise lakes invite private morning swims. Unwind at cliff-top spas featuring thermal infinity pools suspended high above Lake Lucerne.",
         "Whether crafting your own bespoke timepiece alongside master horologists or soaring over the Matterhorn in a private helicopter, Switzerland delivers sublime luxury with unmatched finesse."
       ],
@@ -1120,7 +1120,7 @@ export const popularJourneys: Journey[] = [
         "Conclude in Udaipur, the City of Lakes, with half-day sightseeing of Bharatiya Lok Kala Mandal, Jag Mandir, and Saheliyon Ki Bari, relaxing along serene waterfront promenades."
       ],
       "quote": "Rajasthan is not merely a destination; it is an aristocratic state of mind where every palace threshold welcomes you as royalty.",
-      "quoteAuthor": "Sobhavi Royal Concierge"
+      "quoteAuthor": "Holiday Habits Team"
     },
     "itinerary": [
       {
@@ -1249,7 +1249,7 @@ export const popularJourneys: Journey[] = [
         "Return to Port Blair to uncover the British and Japanese colonial history of Ross Island and embark on an exciting underwater coral safari at North Bay."
       ],
       "quote": "The Andaman Islands offer India's most pristine waters and coral ecosystems, curated with effortless island luxury.",
-      "quoteAuthor": "Sobhavi Island Concierge"
+      "quoteAuthor": "Holiday Habits Team"
     },
     "itinerary": [
       {
@@ -1494,7 +1494,7 @@ export const popularJourneys: Journey[] = [
         "Explore the ancient timber architecture of Hadimba Devi Temple, visit serene Tibetan monasteries, and venture into Solang Valley for thrilling alpine views."
       ],
       "quote": "The Himalayas do not simply give you a view; they give you a renewed perspective on life.",
-      "quoteAuthor": "Sobhavi Mountain Concierge"
+      "quoteAuthor": "Holiday Habits Team"
     },
     "itinerary": [
       {
@@ -2197,7 +2197,7 @@ export const popularJourneys: Journey[] = [
       "intro": "The Swiss Alps in unmatched luxury, where snowcapped pinnacles meet three-Michelin-star cuisine and legendary railway engineering.",
       "body": [
         "In car-free Zermatt, step onto your private cedar balcony at The Omnia to gaze at the majestic pyramid of the Matterhorn. Ride the historic Gornergrat cogwheel train or take a private helicopter to high alpine glaciers for private skiing or secluded snowshoe walks.",
-        "Board the Glacier Express in Excellence Class, enjoying a guaranteed window seat, personal concierge service, and a five-course gourmet lunch paired with Swiss wines while traversing 291 bridges and 91 tunnels.",
+        "Board the Glacier Express in Excellence Class, enjoying a guaranteed window seat, dedicated onboard service, and a five-course gourmet lunch paired with Swiss wines while traversing 291 bridges and 91 tunnels.",
         "In St. Moritz and Lake Lucerne, experience world-renowned mountain wellness at B\u00fcrgenstock Resort, soaking in an infinity pool that appears suspended high in the clouds above the blue lake."
       ],
       "quote": "The mountains are calling, and here in Switzerland they speak the language of absolute perfection.",

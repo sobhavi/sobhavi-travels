@@ -176,7 +176,7 @@ export default function GroupToursPage() {
               <span className={styles.eyebrow}>THE CORPORATE & GROUP EDGE</span>
               <h2 className={styles.sectionTitle}>Why Groups Choose Sobhavi Travels</h2>
               <p className={styles.sectionSubtitle}>
-                We combine volume buying power with high-touch personal concierge management.
+                We combine group pricing power with hands-on personal trip support.
               </p>
             </div>
 

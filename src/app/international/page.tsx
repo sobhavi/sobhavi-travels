@@ -7,7 +7,7 @@ export const revalidate = 0; // Fresh content
 
 export const metadata = {
   title: "International Luxury Tour Packages | Sobhavi Travels",
-  description: "Curated international holidays across Dubai, Singapore, Bali, Maldives, and Vietnam. 5-star luxury resorts, private transfers, visa assistance, and dedicated concierge support."
+  description: "Curated international holidays across Dubai, Singapore, Bali, Maldives, and Vietnam. 5-star resorts, private transfers, visa assistance, and dedicated travel support."
 };
 
 interface DayPlan {
@@ -129,7 +129,7 @@ const FALLBACK_INTERNATIONAL: IntlDest[] = [
 const INTERNATIONAL_FAQS = [
   {
     q: "Do you handle visa processing for international holidays?",
-    a: "Yes. Our international visa concierge manages end-to-end visa applications, including Dubai 30/60 days e-visas, Singapore e-visas, Thailand Visa-on-Arrival assistance, and Schengen/US tourist visa appointments and document verification."
+    a: "Yes. Our international visa team manages end-to-end visa applications, including Dubai 30/60 days e-visas, Singapore e-visas, Thailand Visa-on-Arrival assistance, and Schengen/US tourist visa appointments and document verification."
   },
   {
     q: "Can we include international flights in our holiday package?",
@@ -141,7 +141,7 @@ const INTERNATIONAL_FAQS = [
   },
   {
     q: "How can I customize an international package?",
-    a: "Simply tap 'Book This Package' or message our WhatsApp concierge at +917406994752. We adjust trip lengths, select your preferred 5-star resorts, and add special experiences like helicopter charters, yacht rentals, or private romantic dining."
+    a: "Simply tap 'Book This Package' or message us on WhatsApp at +917406994752. We adjust trip lengths, select your preferred 5-star resorts, and add special experiences like helicopter charters, yacht rentals, or private romantic dining."
   }
 ];
 
@@ -203,7 +203,7 @@ export default function InternationalPage() {
                   rel="noopener noreferrer"
                   className="btn-outline"
                 >
-                  WhatsApp Concierge
+                  Chat on WhatsApp
                 </a>
               </div>
 
@@ -222,7 +222,7 @@ export default function InternationalPage() {
                 </div>
                 <div className={styles.perkItem}>
                   <span className={styles.perkIcon}>✓</span>
-                  <span>Global Concierge Desk: {phone}</span>
+                  <span>Global Support Desk: {phone}</span>
                 </div>
               </div>
             </div>

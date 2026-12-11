@@ -23,7 +23,7 @@ export default function FlightsPage() {
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
                     <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.3c.4-.2.6-.6.5-1.1z"/>
                   </svg>
-                  FLIGHT TICKETING & CONCIERGE
+                  FLIGHT TICKETING & SUPPORT
                 </span>
                 <h1 className={styles.heroTitle}>Effortless Flight Bookings.</h1>
                 <p className={styles.heroDesc}>
@@ -143,7 +143,7 @@ export default function FlightsPage() {
 
             <div className={styles.articleBody}>
               <div className={styles.sectionBlock}>
-                <h3>1. Human Concierge Over Automated Chatbots</h3>
+                <h3>1. Real Travel Planners Over Automated Chatbots</h3>
                 <p>
                   When flight schedules change unexpectedly or weather causes connections to tighten, generic web portals leave passengers stranded with automated voice menus. At Sobhavi Travels, every passenger is assigned a dedicated ticketing specialist. With a single direct message to our WhatsApp desk (+917406994752), rescheduling, boarding pass retrieval, and meal preferences are resolved in real time.
                 </p>

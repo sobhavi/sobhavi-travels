@@ -4,7 +4,7 @@ import styles from './page.module.css';
 
 export const metadata = {
   title: "Luxury Honeymoon Packages & Private Couple Escapes | Sobhavi Travels",
-  description: "Bespoke international & domestic luxury honeymoons. Private overwater villas, candlelit beach dinners, scenic seaplane transfers, and 24/7 dedicated travel concierge.",
+  description: "Bespoke international & domestic luxury honeymoons. Private overwater villas, candlelit beach dinners, scenic seaplane transfers, and 24/7 dedicated travel support.",
   keywords: "honeymoon packages, luxury honeymoon maldives, bali honeymoon package, switzerland couple tour, romantic escapes, sobhavi travels"
 };
 
@@ -78,7 +78,7 @@ const HONEYMOON_PERKS = [
   {
     icon: "🛡️",
     title: "24/7 Travel Buddy",
-    desc: "Your personal concierge handles airport transfers, flight check-ins, and restaurant bookings on WhatsApp."
+    desc: "Your dedicated travel planner handles airport transfers, flight check-ins, and restaurant bookings on WhatsApp."
   }
 ];
 
@@ -268,7 +268,7 @@ export default function HoneymoonPage() {
               <div className={styles.sectionBlock}>
                 <h3>4. Timelines, Visas & Stress-Free Document Handling</h3>
                 <p>
-                  International visa protocols require precision. For Schengen visas covering Switzerland, France, or Greece, visa slots fill up months ahead. When you plan with Sobhavi Travels, our dedicated Visa Concierge secures biometric dates, drafts verified flight reservations and luxury hotel vouchers, and conducts comprehensive document audits to guarantee peace of mind.
+                  International visa protocols require precision. For Schengen visas covering Switzerland, France, or Greece, visa slots fill up months ahead. When you plan with us, our dedicated Visa Team secures biometric dates, drafts verified flight reservations and luxury hotel vouchers, and conducts comprehensive document audits to guarantee peace of mind.
                 </p>
               </div>
             </div>
@@ -298,7 +298,7 @@ export default function HoneymoonPage() {
         <section className={styles.enquiryBannerSection}>
           <div className="container">
             <div className={styles.enquiryBannerCard}>
-              <span className={styles.bannerBadge}>YOUR PERSONAL CONCIERGE AWAITS</span>
+              <span className={styles.bannerBadge}>YOUR DEDICATED TRAVEL TEAM AWAITS</span>
               <h2 className={styles.bannerTitle}>Ready to Design Your Dream Honeymoon?</h2>
               <p className={styles.bannerDesc}>
                 Tell us your preferred dates and dream destinations. Our honeymoon specialists will craft an exclusive, personalized itinerary within 24 hours.

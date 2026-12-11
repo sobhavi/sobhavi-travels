@@ -44,7 +44,7 @@ export default function FloatingContact() {
   const waUrl = `https://wa.me/${finalWa}?text=${encodeURIComponent("Hello! I am looking to plan a holiday with Sobhavi Travels.")}`;
 
   return (
-    <aside className={styles.floatingContainer} aria-label="Quick Contact Concierge">
+    <aside className={styles.floatingContainer} aria-label="Quick Contact">
       {/* WhatsApp Button */}
       <a href={waUrl} target="_blank" rel="noopener noreferrer" className={`${styles.pillBtn} ${styles.waBtn}`} aria-label="Chat on WhatsApp">
         <span className={styles.waPulse} />

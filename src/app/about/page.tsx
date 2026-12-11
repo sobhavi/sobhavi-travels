@@ -27,7 +27,7 @@ export default function AboutPage() {
             <div className={styles.storyGrid}>
               <img 
                 src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop" 
-                alt="Sobhavi Travels Concierge Team" 
+                alt="Holiday Habits Travel Team" 
                 className={styles.storyImage}
               />
               <div className={styles.storyContent}>
@@ -39,7 +39,7 @@ export default function AboutPage() {
                   Whether securing private helicopter charters for Kedarnath VIP darshan, reserving coveted overwater villas in the Maldives, or synchronizing private chauffeur arrivals across Rajasthan's historic palaces — our specialists handle flights, 5-star accommodations, gourmet dining, and private transfers as a singular, harmonious experience.
                 </p>
                 <p>
-                  With direct WhatsApp concierge access to dedicated destination managers (+917406994752), you travel with total confidence that a personal travel advocate is always just a message away.
+                  With direct WhatsApp access to dedicated travel planners (+917406994752), you travel with total confidence that a personal travel advocate is always just a message away.
                 </p>
                 <div style={{ marginTop: '2rem' }}>
                   <Link href="/enquire" className="btn-gold">

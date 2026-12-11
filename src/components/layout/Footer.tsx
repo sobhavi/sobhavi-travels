@@ -70,7 +70,7 @@ export default function Footer() {
     email: company.email || "hello@sobhavitravel.com",
     address: company.address || "Ground Floor, No. 19, 2nd Cross, NR Layout, Kalyanagar, Babusapalya, Bengaluru 560043",
     workingHours: "Mon – Sat: 12:00 PM – 9:00 PM (IST)",
-    socialHeading: "Connect With Our Concierge",
+    socialHeading: "Connect With Us",
     copyrightText: "All rights reserved. Travel made memorable.",
     creditText: "codeorbit.cloud",
     creditLink: "https://www.codeorbit.cloud"
@@ -279,7 +279,7 @@ export default function Footer() {
                   <Link href="/about" className={styles.navLink}>About Sobhavi Travels</Link>
                 </li>
                 <li>
-                  <Link href="/contact" className={styles.navLink}>Contact Concierge</Link>
+                  <Link href="/contact" className={styles.navLink}>Contact Us</Link>
                 </li>
                 <li>
                   <Link href="/blog" className={`${styles.navLink} ${styles.goldJournalLink}`}>

@@ -85,7 +85,7 @@ export default function CategoriesDirectoryPage() {
                   rel="noopener noreferrer"
                   className={styles.ctaWaBtn}
                 >
-                  💬 WhatsApp Concierge
+                  💬 Chat on WhatsApp
                 </a>
               </div>
             </div>

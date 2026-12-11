@@ -87,7 +87,7 @@ export default async function DestinationPage({ params }: PageProps) {
           },
           {
             q: `What premium services are included with Sobhavi Travels in ${legacy.name}?`,
-            a: `We provide private chauffeur-driven luxury sedans/SUVs, pre-arranged VIP entry passes to monuments, curated 5-star hotel accommodations, and 24/7 concierge support.`,
+            a: `We provide private chauffeur-driven luxury sedans/SUVs, pre-arranged VIP entry passes to monuments, curated 5-star hotel accommodations, and 24/7 WhatsApp support.`,
           },
         ],
       };

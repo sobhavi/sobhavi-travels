@@ -115,7 +115,7 @@ export default function CategoryPage({ params }: { params: Promise<{ slug: strin
                   rel="noopener noreferrer"
                   className={styles.sidebarWaBtn}
                 >
-                  💬 WhatsApp Concierge
+                  💬 Chat on WhatsApp
                 </a>
               </div>
               <div className={styles.categoryDescription}>

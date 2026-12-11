@@ -38,7 +38,7 @@ export default function JourneyDetail({ params }: { params: Promise<{ slug: stri
         {
           category: "Luxury Category",
           price: journey.price === "Bespoke / On Request" ? "₹75,000 per person sharing" : "₹62,000 per person sharing",
-          details: `${journey.destination}: Signature Palace Suites & Private Villas • All Gourmet Meals • VIP Concierge & Fast-Track Access`
+          details: `${journey.destination}: Signature Palace Suites & Private Villas • All Gourmet Meals • VIP Support & Fast-Track Access`
         }
       ];
 
@@ -190,7 +190,7 @@ export default function JourneyDetail({ params }: { params: Promise<{ slug: stri
                 rel="noopener noreferrer" 
                 className={styles.secondaryHeroBtn}
               >
-                WhatsApp Concierge
+                Chat on WhatsApp
               </a>
             </div>
           </div>

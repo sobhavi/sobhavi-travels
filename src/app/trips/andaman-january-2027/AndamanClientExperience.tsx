@@ -5,22 +5,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import Navbar from "@/components/layout/Navbar";
-import { 
-  Calendar, 
-  MapPin, 
-  Clock, 
-  Check, 
-  X, 
-  MessageCircle, 
-  Phone, 
-  Mail, 
-  ChevronDown, 
+import {
+  Check,
+  X,
+  MessageCircle,
+  ChevronDown,
   Sparkles,
-  ArrowRight,
-  ShieldCheck,
-  Heart,
-  Users,
-  Award
+  Heart
 } from "lucide-react";
 import styles from "./page.module.css";
 
@@ -28,6 +19,8 @@ const WHATSAPP_PRIMARY = "917406994752";
 const WHATSAPP_SECONDARY = "919180462154";
 const PHONE_PRIMARY = "+91 74069 94752";
 const PHONE_SECONDARY = "+91 91804 62154";
+const PHONE_TERTIARY = "+91 82178 73020";
+const TEL_TERTIARY = "+918217873020";
 const EMAIL = "hello@sobhavitravel.com";
 
 export default function AndamanClientExperience() {
@@ -82,74 +75,74 @@ export default function AndamanClientExperience() {
     {
       day: "DAY 1",
       date: "SAT 23 JAN",
-      title: "Hello, islands!",
+      title: "HELLO, ISLANDS!",
       points: [
-        "Land in Port Blair and breathe in that tropical sea air.",
-        "Check in, freshen up, and take it slow.",
-        "Icebreaker games and get to know your fellow travellers.",
-        "Step into history at the Cellular Jail: the Kalapani stories + a breathtaking 360° view from the top terrace.",
-        "Golden-hour stroll at Corbyn's Cove, the city's serene palm-fringed beach."
+        "Land in Port Blair - check in, freshen up, breathe in that sea air.",
+        "Icebreaker games: first hello to your island sisters.",
+        "Step into history at the Cellular Jail - Kalapani stories + a 360° view from the top.",
+        "Golden-hour stroll at Corbyn's Cove, the city's palm-fringed beach."
       ],
       stayTag: "Night 1 · Port Blair | dinner + breakfast sorted",
-      image: "/images/trips/andaman/day-1-cellular-jail.jpg",
+      image: "/images/trips/andaman/real-cellular-jail-1.jpg",
       caption: "Cellular Jail, Port Blair",
-      alt: "Cellular Jail Port Blair"
+      alt: "Solo female traveller at Cellular Jail, Port Blair"
     },
     {
       day: "DAY 2",
       date: "SUN 24 JAN",
-      title: "Ferry day + the blue-flag beach",
+      title: "FERRY DAY + RADHANAGAR",
       points: [
-        "Morning premium catamaran to Havelock (Swaraj Dweep) - azure sea views on the house.",
-        "Check in and slow right down to island time.",
-        "Afternoon at Radhanagar Beach: globally celebrated blue-flag certified stretch made for dips and epic sunsets.",
-        "Pack a change of clothes + towels - you'll definitely want the water."
+        "Morning premium catamaran to Havelock (Swaraj Dweep) - sea views on the house.",
+        "Check in and slow right down.",
+        "Afternoon at Radhanagar Beach: blue-flag certified, made for swims + sunsets.",
+        "Pack a change of clothes + towels - you'll want the water."
       ],
       stayTag: "Nights 2-3 · Havelock | dinner + breakfast sorted",
-      image: "/images/trips/andaman/day-2-radhanagar.jpg",
-      caption: "Radhanagar Beach, Havelock",
-      alt: "Radhanagar Beach Havelock"
+      image: "/images/trips/andaman/real-coconut-beach.jpg",
+      caption: "Slowing down · Havelock Island",
+      alt: "Fresh coconut by turquoise Havelock waters"
     },
     {
       day: "DAY 3",
       date: "MON 25 JAN",
-      title: "Under the sea (almost)",
+      title: "UNDER THE SEA (ALMOST)",
       points: [
-        "Semi-submarine cruise to Elephanta Beach in air-conditioned comfort with priority entry.",
-        "Packed lunch on board + professional photos to take home as keepsakes.",
-        "Snorkelling, jet ski, banana rides + sea walk on the beach (optional, at your own pace).",
-        "Weather playing spoilsport? We smoothly swap to the equally stunning Kala Pathar Beach."
+        "Semi-submarine cruise to Elephanta Beach - AC comfort, priority entry.",
+        "Packed lunch on board + professional photos to take home.",
+        "Snorkelling, jet ski, banana rides + sea walk on the beach (optional, at your pace).",
+        "Weather playing spoilsport? We swap to Kala Pathar Beach."
       ],
       stayTag: "Night 3 · Havelock | packed lunch + dinner + breakfast",
       image: "/images/trips/andaman/day-3-snorkelling.jpg",
-      caption: "snorkelling · optional extra",
-      alt: "Snorkelling and Marine Reefs"
+      caption: "Elephanta Coral Reefs & Cruise",
+      alt: "Coral reefs and marine life at Elephanta Beach"
     },
     {
       day: "DAY 4",
       date: "TUE 26 JAN",
-      title: "Neil Island, naturally",
+      title: "NEIL ISLAND, NATURALLY",
       points: [
-        "Ferry to Neil Island (Shaheed Dweep), check in and head out exploring.",
-        "Bharatpur Beach: pristine white powder sand + shallow lagoon blue water made for wading.",
-        "Golden sunset spectacle at Laxmanpur Beach.",
-        "The Natural Bridge at low tide - millions of years of living corals sculpting natural architecture."
+        "Ferry to Neil Island (Shaheed Dweep), check in and head out.",
+        "Bharatpur Beach: white sand + shallow blue water, made for wading.",
+        "Sunset show at Laxmanpur Beach.",
+        "The Natural Bridge at low tide - corals did the architecture."
       ],
       stayTag: "Night 4 · Neil Island | dinner + breakfast sorted",
-      image: "/images/trips/andaman/day-4-natural-bridge.jpg",
+      image: "/images/trips/andaman/real-natural-bridge.jpg",
       caption: "Natural Bridge, Neil Island",
-      alt: "Natural Bridge Neil Island"
+      alt: "Natural Coral Bridge at Neil Island"
     },
     {
       day: "DAY 5",
       date: "WED 27 JAN",
-      title: "Back to Port Blair, with a show",
+      title: "BACK FOR THE NIGHT SHOW",
       points: [
-        "Easy morning ferry ride back to Port Blair, check in and relax.",
-        "Evening at the Cellular Jail Light & Sound Show - Kalapani's poignant story narrated under the stars.",
-        "Last island night: group celebratory dinner, photo swaps + lifelong travel sisterhood."
+        "Easy morning ferry back to Port Blair, check in and relax.",
+        "Evening at the Cellular Jail Light & Sound Show - Kalapani's story under the stars.",
+        "Last island night: group dinner, photo swaps + tall tales.",
+        "Dinner and breakfast sorted, as always."
       ],
-      stayTag: "Night 5 · Port Blair | dinner + breakfast sorted",
+      stayTag: "Night 5 · Port Blair | farewell island dinner",
       image: "/images/trips/andaman/day-5-light-sound.jpg",
       caption: "Light & Sound Show, Cellular Jail",
       alt: "Cellular Jail Light and Sound Show"
@@ -157,35 +150,36 @@ export default function AndamanClientExperience() {
     {
       day: "DAY 6",
       date: "THU 28 JAN",
-      title: "Until next time, island sisters",
+      title: "SEE YOU, ISLAND SISTERS",
       points: [
-        "Slow breakfast together, heartfelt hugs, and phone-number swaps.",
-        "Airport transfers sorted - we get you there with plenty of time to spare.",
-        "Fly home with a camera roll overflowing with Andaman blues (reach airport ~2 hrs early)."
+        "Slow breakfast, last hugs, phone-number swaps.",
+        "Airport transfers sorted - we get you there with time to spare.",
+        "Fly home with a camera roll full of blues (reach the airport about 2 hrs early).",
+        "Reunion soon? 100%."
       ],
-      stayTag: "Day 6 · fly home | breakfast included",
-      image: "/images/trips/andaman/day-6-departure.jpg",
+      stayTag: "Day 6 · Fly Home | breakfast included",
+      image: "/images/trips/andaman/real-beach-waves.jpg",
       caption: "One last look at that water",
-      alt: "Andaman crystal clear sea"
+      alt: "Crystal clear turquoise Andaman shoreline"
     }
   ];
 
   const faqs = [
     {
       q: "Can I join solo? Is it safe for single women?",
-      a: "Yes! In fact, most women join completely solo. That is the whole spirit of our 'Strangers to Sisters' trips. You are welcomed into an all-female, supportive, verified travel circle with 24/7 on-ground female-friendly chaperones and private transfers throughout."
+      a: "Yes! Most sisters on our departures join completely solo. That is the heart of 'Come solo. Leave with island sisters.' You travel in a vetted 10-woman circle with verified 3-star stays, same-gender twin sharing, private AC transfers, and our local crew at every jetty."
     },
     {
       q: "What is the room sharing arrangement?",
-      a: "The early bird package is based on double sharing in comfortable, verified 3-star handpicked properties with twin beds and private attached bathrooms. If you prefer a private room for yourself, a single supplement can be arranged on request."
+      a: "The package is based on comfortable double-sharing rooms in handpicked 3-star properties across Port Blair, Havelock, and Neil Island. If you prefer a private room, a single supplement can be arranged on request."
     },
     {
-      q: "Are flights included?",
-      a: "Flights to and from Port Blair (IXZ) are not included, allowing travellers to fly from any city in India (Delhi, Mumbai, Bengaluru, Chennai, Kolkata, Hyderabad, etc.) or use their preferred airlines/credit card points. We will advise you on the recommended flight arrival/departure windows."
+      q: "Are flights or extra GST/TCS charged separately?",
+      a: "Our price (currently ₹33,299/- until 15th December 2026) is 100% all-inclusive of GST—zero surprise taxes at checkout. Flights to and from Port Blair (IXZ) are not included so you can fly from your home city; we advise you on the best arrival/departure windows before booking."
     },
     {
-      q: "What is the booking deposit & cancellation policy?",
-      a: "You can block your seat with an initial deposit. Because spots on this island catamaran & hotel block are strictly limited to a boutique group size, we recommend locking in the early bird offer before 14th November 2026."
+      q: "How do the price tiers and booking deposit work?",
+      a: "Prices step up automatically as each deadline passes: ₹31,699/- (closed 30 Nov), ₹33,299/- (active until 15 Dec 2026), and ₹34,699/- till the last slots fill. You can lock your spot today with a ₹5,000 advance via UPI, with the remaining balance due before departure."
     }
   ];
 
@@ -195,14 +189,17 @@ export default function AndamanClientExperience() {
       <Navbar />
 
       <main className={styles.contentWrapper}>
-        {/* 1. CINEMATIC HERO */}
+        {/* 1. CINEMATIC HERO WITH REAL ANDAMAN LAGOON VIDEO */}
         <section className={styles.heroSection}>
-          <Image
-            src="/images/trips/andaman/hero-radhanagar.jpg"
-            alt="Radhanagar Beach Andaman"
-            fill
-            className={styles.heroBgImage}
-            priority
+          <video
+            src="/videos/trips/andaman-lagoon.mp4"
+            poster="/images/trips/andaman/hero-radhanagar.jpg"
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            className={styles.heroBgVideo}
           />
           <div className={styles.heroOverlay} />
 
@@ -218,30 +215,27 @@ export default function AndamanClientExperience() {
               "Come solo. Leave with island sisters."
             </div>
 
-            <div className={styles.heroTripSpecsRow}>
-              <span className={`${styles.specBadge} ${styles.specHighlight}`}>
-                <Calendar size={16} />
-                23 – 28 January 2027
-              </span>
-              <span className={styles.specBadge}>
-                <Clock size={16} />
-                5 Nights / 6 Days
-              </span>
-              <span className={styles.specBadge}>
-                <Users size={16} />
-                Women Only · Island Sisters
-              </span>
-              <span className={`${styles.specBadge} ${styles.specHighlight}`}>
-                <Award size={16} />
-                Early Bird: INR 33,299/-
-              </span>
-            </div>
-
             <div className={styles.heroRouteStrip}>
               PORT BLAIR <span className={styles.routeSep}>→</span> 
               HAVELOCK <span className={styles.routeSep}>→</span> 
               NEIL ISLAND <span className={styles.routeSep}>→</span> 
               PORT BLAIR
+            </div>
+
+            {/* Translucent Live Fare & Spots Whisper Strip */}
+            <div className={styles.heroWhisperStrip}>
+              <span>5 Nights / 6 Days</span>
+              <span className={styles.heroWhisperDot}>•</span>
+              <span>
+                Today&apos;s Fare:{" "}
+                <span className={styles.heroWhisperPriceRed}>₹33,299/-</span>
+                <span className={styles.heroWhisperGst}>(Incl. GST)</span>
+              </span>
+              <span className={styles.heroWhisperDot}>•</span>
+              <span className={styles.heroWhisperSlots}>
+                <span className={styles.pulseDot} />
+                <span>6/10 Filled · Last 4 Left</span>
+              </span>
             </div>
 
             <div className={styles.heroActionGroup}>
@@ -257,19 +251,19 @@ export default function AndamanClientExperience() {
                 <span>Reserve Your Seat</span>
               </button>
               <a
-                href={getWaLink("Hello Sobhavi Travels! I want to join the Andaman Women-Only Trip (23-28 January 2027). Please share details.")}
+                href={getWaLink("Hello Holiday Habits! I want to join the Andaman Women-Only Trip (23-28 January 2027). Please share details.")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={styles.btnSecondaryOutline}
               >
                 <MessageCircle size={18} />
-                <span>WhatsApp Concierge</span>
+                <span>Chat on WhatsApp</span>
               </a>
             </div>
           </div>
         </section>
 
-        {/* 2. THE FEELING SECTION */}
+        {/* 2. THE FEELING SECTION + CURATOR BASICS BAR */}
         <section className={styles.feelingSection}>
           <div className={styles.feelingGrid}>
             <div className={styles.stickyNoteCard}>
@@ -279,29 +273,57 @@ export default function AndamanClientExperience() {
                 <span className={styles.feelingHeadlineAccent}>Just a yes to something new.</span>
               </h2>
               <p className={styles.feelingDesc}>
-                Six days of tropical island time with a curated group of like-minded women who start out as strangers on day one, and leave as lifelong island sisters by day six.
+                Six days of tropical island time with an intimate circle of 10 women who start out as strangers on Day 1, and leave as lifelong island sisters by Day 6.
               </p>
               <p className={styles.feelingDesc}>
-                Whether you’re taking your first solo trip, celebrating personal time, or craving the turquoise Andaman blues — leave the logistics, ferry bookings, and itineraries to us.
+                Most sisters book completely solo. Same-gender double sharing in comfortable 3-star stays, private AC transfers, and our island crew at every jetty are all sorted before you pack.
               </p>
               <div className={styles.sisterPill}>
-                ✦ Come solo — most of us are. Strangers on Day 1, island sisters by Day 6.
+                ✦ Strangers on Day 1, island sisters by Day 6.
               </div>
             </div>
 
             <div className={styles.polaroidWrapper}>
               <div className={`${styles.polaroidFrame} ${styles.polaroidFrameAlt}`}>
                 <Image
-                  src="/images/trips/andaman/polaroid-bharatpur.jpg"
-                  alt="Bharatpur Beach, Neil Island"
+                  src="/images/trips/andaman/real-cellular-jail-2.jpg"
+                  alt="Come solo. Leave with island sisters."
                   width={600}
-                  height={500}
+                  height={750}
                   className={styles.polaroidImg}
                 />
                 <div className={styles.polaroidCaption}>
-                  Bharatpur Beach · Neil Island
+                  Come solo · Leave with island sisters
                 </div>
               </div>
+            </div>
+          </div>
+
+          {/* Curator's Stamp Bar (The Basics from PDF Page 2) */}
+          <div className={styles.basicsBar}>
+            <div>
+              <div className={styles.basicsLabel}>Dates</div>
+              <div className={styles.basicsValue}>23 – 28 Jan 2027</div>
+            </div>
+            <div>
+              <div className={styles.basicsLabel}>Duration</div>
+              <div className={styles.basicsValue}>5 nights / 6 days</div>
+            </div>
+            <div>
+              <div className={styles.basicsLabel}>Group</div>
+              <div className={styles.basicsValue}>Women-only group</div>
+            </div>
+            <div>
+              <div className={styles.basicsLabel}>Stays</div>
+              <div className={styles.basicsValue}>3-star comfortable stays</div>
+            </div>
+            <div>
+              <div className={styles.basicsLabel}>Meals</div>
+              <div className={styles.basicsValue}>Breakfast + dinner daily</div>
+            </div>
+            <div>
+              <div className={styles.basicsLabel}>Ferries</div>
+              <div className={styles.basicsValue}>Premium catamaran ferries</div>
             </div>
           </div>
         </section>
@@ -320,6 +342,13 @@ export default function AndamanClientExperience() {
                   className={styles.islandMapIllustration}
                 />
               </div>
+              <div className={styles.highlightsTagsRow}>
+                <span className={styles.highlightTag}>✦ Blue-flag Radhanagar</span>
+                <span className={styles.highlightTag}>✦ Elephanta Semi-Submarine</span>
+                <span className={styles.highlightTag}>✦ Natural Bridge</span>
+                <span className={styles.highlightTag}>✦ Kala Pathar Backup</span>
+                <span className={styles.highlightTag}>✦ Icebreakers &amp; Photo Swaps</span>
+              </div>
             </div>
 
             <div className={styles.weekNotesCard}>
@@ -327,11 +356,11 @@ export default function AndamanClientExperience() {
               <ul className={styles.notesList}>
                 <li className={styles.noteItem}>
                   <span className={styles.noteNum}>01</span>
-                  <span className={styles.noteText}>Land in Port Blair + Cellular Jail + Corbyn's Cove</span>
+                  <span className={styles.noteText}>Land in Port Blair + Cellular Jail + Corbyn&apos;s Cove</span>
                 </li>
                 <li className={styles.noteItem}>
                   <span className={styles.noteNum}>02</span>
-                  <span className={styles.noteText}>Ferry to Havelock + Radhanagar Beach sunsets</span>
+                  <span className={styles.noteText}>Premium catamaran to Havelock + Radhanagar sunsets</span>
                 </li>
                 <li className={styles.noteItem}>
                   <span className={styles.noteNum}>03</span>
@@ -343,11 +372,11 @@ export default function AndamanClientExperience() {
                 </li>
                 <li className={styles.noteItem}>
                   <span className={styles.noteNum}>05</span>
-                  <span className={styles.noteText}>Ferry back to Port Blair + Light & Sound Show</span>
+                  <span className={styles.noteText}>Ferry back to Port Blair + Light &amp; Sound Show</span>
                 </li>
                 <li className={styles.noteItem}>
                   <span className={styles.noteNum}>06</span>
-                  <span className={styles.noteText}>Hugs, goodbyes + airport drop</span>
+                  <span className={styles.noteText}>Slow breakfast, hugs, photo swaps + airport drop</span>
                 </li>
               </ul>
             </div>
@@ -418,31 +447,31 @@ export default function AndamanClientExperience() {
           </div>
         </section>
 
-        {/* 5. THE PRACTICAL BITS (INCLUSIONS / EXCLUSIONS) */}
+        {/* 5. THE PRACTICAL BITS (WE'VE GOT YOU / ON YOU FROM PDF PAGE 9) */}
         <section className={styles.practicalSection}>
           <div className={styles.sectionHeadingWrapper}>
-            <span className={styles.sectionPill}>TRANSPARENT DETAILS</span>
-            <h2 className={styles.sectionMainTitle}>The Practical Bits</h2>
+            <span className={styles.sectionPill}>THE DETAILS</span>
+            <h2 className={styles.sectionMainTitle}>Transparent Island Planning</h2>
             <p className={styles.sectionSubDesc}>
-              No hidden costs or unexpected surprises. Exactly what is included and what is on you.
+              Zero hidden taxes — all prices are inclusive of GST. Exactly what we&apos;ve got covered and what is on you.
             </p>
           </div>
 
           <div className={styles.practicalGrid}>
-            {/* INCLUDED */}
+            {/* WE'VE GOT YOU */}
             <div className={styles.includedCard}>
               <h3 className={`${styles.practicalHeading} ${styles.includedHeading}`}>
                 <Check size={22} className={styles.checkIcon} />
-                <span>INCLUDED</span>
+                <span>WE&apos;VE GOT YOU</span>
               </h3>
               <ul className={styles.practicalList}>
                 <li className={styles.practicalItem}>
                   <span className={styles.checkIcon}>✓</span>
-                  <span><strong>5 nights' stay</strong> in comfortable 3-star handpicked properties across Port Blair, Havelock + Neil Island</span>
+                  <span><strong>5 nights, sharing rooms</strong> across 3 islands (Port Blair, Havelock + Neil Island)</span>
                 </li>
                 <li className={styles.practicalItem}>
                   <span className={styles.checkIcon}>✓</span>
-                  <span><strong>Daily breakfast + dinner</strong> freshly prepared at verified restaurants and hotels</span>
+                  <span><strong>3-star stays</strong> with breakfast + dinner daily</span>
                 </li>
                 <li className={styles.practicalItem}>
                   <span className={styles.checkIcon}>✓</span>
@@ -450,85 +479,160 @@ export default function AndamanClientExperience() {
                 </li>
                 <li className={styles.practicalItem}>
                   <span className={styles.checkIcon}>✓</span>
-                  <span><strong>Airport + jetty transfers</strong> in comfortable air-conditioned private vehicles</span>
+                  <span><strong>Airport + jetty transfers (AC)</strong> in private comfortable vehicles</span>
                 </li>
                 <li className={styles.practicalItem}>
                   <span className={styles.checkIcon}>✓</span>
-                  <span><strong>All sightseeing + entry tickets</strong> as per the confirmed itinerary</span>
+                  <span><strong>Ferries + semi-submarine cruise</strong> (Makruzz / Green Ocean / Nautika)</span>
                 </li>
                 <li className={styles.practicalItem}>
                   <span className={styles.checkIcon}>✓</span>
-                  <span><strong>Premium catamaran ferries</strong> (Makruzz / Green Ocean / Nautika) between islands</span>
+                  <span><strong>Sightseeing + entry tickets</strong> as per the confirmed itinerary</span>
                 </li>
                 <li className={styles.practicalItem}>
                   <span className={styles.checkIcon}>✓</span>
-                  <span><strong>Semi-submarine cruise</strong> to Elephanta Beach for coral viewing</span>
-                </li>
-                <li className={styles.practicalItem}>
-                  <span className={styles.checkIcon}>✓</span>
-                  <span><strong>Cellular Jail Light & Sound Show</strong> reserved tickets</span>
-                </li>
-                <li className={styles.practicalItem}>
-                  <span className={styles.checkIcon}>✓</span>
-                  <span><strong>Meet + greet</strong> by warm local island crew at airport + each jetty</span>
+                  <span><strong>Light &amp; Sound Show + crew support</strong> at airport + every jetty</span>
                 </li>
               </ul>
             </div>
 
-            {/* NOT INCLUDED */}
+            {/* ON YOU */}
             <div className={styles.notIncludedCard}>
               <h3 className={`${styles.practicalHeading} ${styles.notIncludedHeading}`}>
                 <X size={22} className={styles.crossIcon} />
-                <span>NOT INCLUDED</span>
+                <span>ON YOU</span>
               </h3>
               <ul className={styles.practicalList}>
                 <li className={styles.practicalItem}>
                   <span className={styles.crossIcon}>✗</span>
-                  <span>Flights to + from Port Blair (we guide you on the best flight timing)</span>
+                  <span>Flights to + from Port Blair (we guide you on ideal arrival/departure times)</span>
                 </li>
                 <li className={styles.practicalItem}>
                   <span className={styles.crossIcon}>✗</span>
-                  <span>Optional water sports: scuba diving, snorkelling, sea walk, kayaking, Sea Kart</span>
+                  <span>Water sports: scuba, snorkelling, sea walk, kayaking, Sea Kart</span>
                 </li>
                 <li className={styles.practicalItem}>
                   <span className={styles.crossIcon}>✗</span>
-                  <span>Personal expenses, extra meals, alcoholic beverages + dinner transfers beyond itinerary</span>
+                  <span>Personal expenses, extra meals + dinner transfers</span>
                 </li>
                 <li className={styles.practicalItem}>
                   <span className={styles.crossIcon}>✗</span>
-                  <span>Anything not specifically listed under Included</span>
+                  <span>Anything not listed on the left under We&apos;ve got you</span>
                 </li>
               </ul>
             </div>
           </div>
+
+          {/* Coastal Postcard & Good-to-Know Strip featuring 6th uploaded photo */}
+          <div className={styles.coastalShowcase}>
+            <Image
+              src="/images/trips/andaman/real-lighthouse.jpg"
+              alt="Andaman Coastal Lighthouse & Palms"
+              width={220}
+              height={264}
+              className={styles.coastalThumb}
+            />
+            <div className={styles.goodToKnowRibbon}>
+              <div style={{ fontSize: "0.75rem", fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase", color: "#b8972e", marginBottom: "4px" }}>
+                GOOD TO KNOW BEFORE YOU PACK
+              </div>
+              <strong>100% Inclusive of GST:</strong> Unlike operators that add 5% GST + 2% TCS at checkout, your Holiday Habits fare includes all taxes. A tailored packing checklist and Port Blair (IXZ) flight timing guide are shared inside our sisters WhatsApp group!
+            </div>
+          </div>
         </section>
 
-        {/* 6. ISLAND PASS / TICKET CTA */}
+        {/* 6. HOLIDAY HABITS · ISLAND PASS (TIERED FARE WINDOWS + 6/10 SISTERHOOD CIRCLE) */}
         <section className={styles.ticketSection}>
           <div className={styles.ticketContainer}>
             <div className={styles.ticketLeft}>
-              <div className={styles.ticketPassHeader}>
-                SOBHAVI TRAVELS · ISLAND PASS
+              <div className={styles.ticketPassTopRow}>
+                <div className={styles.ticketPassHeader} style={{ marginBottom: 0 }}>
+                  HOLIDAY HABITS · ISLAND PASS
+                </div>
+                <span className={styles.gstIncludedPill}>
+                  ✓ All Prices Incl. GST (No Extra Taxes)
+                </span>
               </div>
               <h2 className={styles.ticketRouteTitle}>
                 PORT BLAIR → HAVELOCK → NEIL
               </h2>
               <div className={styles.ticketSpecs}>
                 <div><strong>Dates:</strong> 23 – 28 January 2027 · 5 nights / 6 days</div>
-                <div><strong>Group:</strong> Women-only group · double-sharing rooms</div>
-                <div><strong>Inclusions:</strong> Ferries, stays, sightseeing + most meals sorted</div>
+                <div><strong>Group:</strong> Women-only circle · double-sharing rooms</div>
+                <div><strong>Inclusions:</strong> Ferries, stays, sightseeing + breakfast &amp; dinner sorted</div>
               </div>
 
-              <div className={styles.earlyBirdBanner}>
-                <div className={styles.earlyBirdPrice}>
-                  Early Bird: INR 33,299/-
+              {/* 3 Boarding Pass Fare Windows */}
+              <div className={styles.fareWindowsSection}>
+                <div className={styles.fareWindowsEyebrow}>
+                  Fares step up automatically as each booking window closes
                 </div>
-                <div className={styles.earlyBirdDeadline}>
-                  ★ Early bird rate active · Limited seats available for Jan 2027!
+                <div className={styles.fareWindowsGrid}>
+                  {/* Tier 1: Scratched out */}
+                  <div className={styles.fareStampClosed}>
+                    <div className={styles.fareBadgeClosed}>Closed Window</div>
+                    <div className={styles.fareDateClosed}>Before 30th November</div>
+                    <div className={styles.farePriceClosed}>₹31,699/-</div>
+                    <span className={styles.fareClosedTag}>Window Passed</span>
+                  </div>
+
+                  {/* Tier 2: Active Red Highlight */}
+                  <div className={styles.fareStampActive}>
+                    <span className={styles.fareBadgeActive}>★ Today&apos;s Active Fare</span>
+                    <div className={styles.fareDateActive}>Before 15th December</div>
+                    <div className={styles.farePriceActiveRed}>₹33,299/-</div>
+                    <div className={styles.fareSubActiveRed}>Incl. GST · Save ₹1,400</div>
+                  </div>
+
+                  {/* Tier 3: Till Slots Last */}
+                  <div className={styles.fareStampFinal}>
+                    <div className={styles.fareBadgeFinal}>Final Release</div>
+                    <div className={styles.fareDateFinal}>Till Slots Last</div>
+                    <div className={styles.farePriceFinal}>₹34,699/-</div>
+                    <div className={styles.fareSubFinal}>After 15 Dec · Incl. GST</div>
+                  </div>
                 </div>
               </div>
 
-              <div style={{ marginTop: "28px", display: "flex", flexWrap: "wrap", gap: "12px" }}>
+              {/* Sisterhood Circle Manifest (6/10 Filled · Last 4 Left) */}
+              <div className={styles.sisterhoodBox}>
+                <div className={styles.sisterhoodHeader}>
+                  <div>
+                    <div className={styles.sisterhoodEyebrow}>THE SISTERHOOD CIRCLE</div>
+                    <div className={styles.sisterhoodTitle}>6/10 Slots Filled — Last 4 Spots Left</div>
+                  </div>
+                  <span className={styles.sisterSpotsPill}>🔥 4 Spots Open</span>
+                </div>
+
+                <div className={styles.sisterhoodRow}>
+                  {[1, 2, 3, 4, 5, 6].map((num) => (
+                    <div key={`filled-${num}`} className={styles.sisterAvatarFilled} title={`Sister #${num} Confirmed`}>
+                      <span>✓</span>
+                      <span>S{num}</span>
+                    </div>
+                  ))}
+                  {[7, 8, 9, 10].map((num) => (
+                    <button
+                      key={`open-${num}`}
+                      type="button"
+                      onClick={() => {
+                        setBookingStep("form");
+                        setModalOpen(true);
+                      }}
+                      className={styles.sisterAvatarOpen}
+                      title="Open Spot — Click to Reserve"
+                    >
+                      You?
+                    </button>
+                  ))}
+                </div>
+
+                <div className={styles.sisterhoodFoot}>
+                  Lock your spot today with <strong>₹5,000 advance</strong> via UPI (remaining ₹28,299 before departure).
+                </div>
+              </div>
+
+              <div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
                 <button
                   type="button"
                   onClick={() => {
@@ -538,10 +642,10 @@ export default function AndamanClientExperience() {
                   className={styles.primaryBookBtn}
                 >
                   <Heart size={18} />
-                  <span>Reserve Your Seat</span>
+                  <span>Reserve Your Seat (₹5,000)</span>
                 </button>
                 <a
-                  href={getWaLink("Hello! I want to book the Early Bird seat (INR 33,299) for the Andaman Women-Only Trip.")}
+                  href={getWaLink("Hello Holiday Habits! I want to book 1 of the last 4 spots (INR 33,299 incl. GST) for the Andaman Women-Only Trip.")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.secondaryWaBtn}
@@ -554,15 +658,19 @@ export default function AndamanClientExperience() {
 
             <div className={styles.ticketRight}>
               <div>
-                <div className={styles.contactBoxTitle}>BOOKINGS & ENQUIRIES</div>
-                <div style={{ fontWeight: "700", marginBottom: "8px", color: "#382F32" }}>Sobhavi Travels Concierge</div>
+                <div className={styles.contactBoxTitle}>BOOKINGS &amp; ENQUIRIES</div>
+                <div style={{ fontWeight: "800", marginBottom: "2px", color: "#382F32" }}>Holiday Habits Team</div>
+                <div style={{ fontSize: "0.76rem", color: "#78716c", marginBottom: "14px" }}>(Formerly Sobhavi Travels)</div>
+                <a href={`tel:${TEL_TERTIARY}`} className={styles.contactPhoneLink}>
+                  📞 {PHONE_TERTIARY}
+                </a>
                 <a href={`tel:${WHATSAPP_PRIMARY}`} className={styles.contactPhoneLink}>
                   📞 {PHONE_PRIMARY}
                 </a>
                 <a href={`tel:${WHATSAPP_SECONDARY}`} className={styles.contactPhoneLink}>
                   📞 {PHONE_SECONDARY}
                 </a>
-                <a href={`mailto:${EMAIL}`} className={styles.contactPhoneLink} style={{ fontSize: "0.95rem" }}>
+                <a href={`mailto:${EMAIL}`} className={styles.contactPhoneLink} style={{ fontSize: "0.95rem", marginTop: "6px" }}>
                   ✉️ {EMAIL}
                 </a>
               </div>
@@ -702,7 +810,7 @@ export default function AndamanClientExperience() {
                     ANDAMAN · WOMEN ONLY (23–28 JAN 2027)
                   </div>
                   <h3 style={{ fontSize: "clamp(1.25rem, 4vw, 1.5rem)", color: "#1c1917", marginTop: "4px", marginBottom: "16px", lineHeight: "1.25" }}>
-                    Reserve Your Spot · Early Bird ₹33,299/-
+                    Reserve Your Spot · ₹33,299/- <span style={{ fontSize: "0.78rem", color: "#059669", fontWeight: 700 }}>(Incl. GST)</span>
                   </h3>
 
                   <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>

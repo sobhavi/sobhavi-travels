@@ -152,7 +152,7 @@ export default function UpcomingGroupTripsClient() {
                 className={styles.btnSecondaryOutline}
               >
                 <MessageCircle size={18} />
-                <span>WhatsApp Concierge</span>
+                <span>Chat on WhatsApp</span>
               </a>
             </div>
           </div>
@@ -290,7 +290,7 @@ export default function UpcomingGroupTripsClient() {
           <div className={styles.ctaBox}>
             <h2 className={styles.ctaHeading}>Ready To Escape The Routine?</h2>
             <p className={styles.ctaSub}>
-              Seats are strictly capped at 15 travelers per departure to maintain our intimate, high-quality group dynamic. Connect with our concierge to book or ask any questions.
+              Seats are strictly capped at 15 travelers per departure to maintain our intimate, high-quality group dynamic. Connect with our team to book or ask any questions.
             </p>
             <div className={styles.ctaButtonRow}>
               <a

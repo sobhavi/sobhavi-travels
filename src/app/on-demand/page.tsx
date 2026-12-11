@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Custom & On-Demand Travel Experiences | Sobhavi Travels",
     description:
-      "Your vision, our unrivaled execution. Bespoke luxury travel planned by seasoned destination specialists with 24/7 private concierge.",
+      "Your vision, our seamless execution. Custom holidays planned by seasoned destination specialists with 24/7 personal support.",
     url: "https://www.sobhavitravel.com/on-demand",
     siteName: "Sobhavi Travels",
     images: [
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Custom & On-Demand Travel Experiences | Sobhavi Travels",
     description:
-      "Tailor-made itineraries, private luxury villas, VIP transfers, and 24/7 personal concierge support.",
+      "Tailor-made itineraries, private villas, VIP transfers, and 24/7 personal travel support.",
     images: ["https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=1200&auto=format&fit=crop"],
   },
 };
@@ -47,7 +47,7 @@ export default function OnDemandPage() {
       "email": "hello@sobhavitravel.com",
     },
     "description":
-      "Tailor-made private travel itineraries, handpicked luxury accommodations, private vehicle transfers and dedicated concierge planning.",
+      "Tailor-made private travel itineraries, handpicked accommodations, private vehicle transfers and dedicated trip planning.",
     "serviceType": "Custom Luxury Travel",
   };
 

@@ -95,7 +95,7 @@ export default function DestinationDetailClient({ destination }: DestinationDeta
                 rel="noopener noreferrer"
                 className={styles.secondaryHeroBtn}
               >
-                WhatsApp Concierge
+                Chat on WhatsApp
               </a>
             </div>
           </div>

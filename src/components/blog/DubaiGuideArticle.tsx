@@ -374,7 +374,7 @@ export default function DubaiGuideArticle() {
         <div className={styles.sectionBadge}>✦ CURATED ITINERARY</div>
         <h2 className={styles.sectionHeading}>A Realistic 5-Night / 6-Day Dubai Itinerary</h2>
         <p className={styles.leadText}>
-          Here is how our Sobhavi concierge curates a balanced, unhurried journey that gives you time to actually enjoy Dubai:
+          Here is how our travel team plans a balanced, unhurried journey that gives you time to actually enjoy Dubai:
         </p>
 
         <div className={styles.timelineWrapper}>
@@ -537,7 +537,7 @@ export default function DubaiGuideArticle() {
         <div className={styles.ctaSubtitle}>TAILOR-MADE LUXURY EXPERIENCES</div>
         <h3 className={styles.ctaTitle}>Planning Your Dubai Holiday from India?</h3>
         <p className={styles.ctaText}>
-          At Sobhavi Travels, we design your Dubai holiday around your hotel preferences, dietary tastes, family pace, and preferred flight timings — complete with visa assistance and on-ground concierge support.
+          At Holiday Habits (formerly Sobhavi Travels), we design your Dubai holiday around your hotel preferences, dietary tastes, family pace, and preferred flight timings — complete with visa assistance and on-ground travel support.
         </p>
         <div className={styles.ctaActions}>
           <a 

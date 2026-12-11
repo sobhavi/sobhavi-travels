@@ -165,7 +165,7 @@ export default function TravelBuddyPage() {
         <section className={styles.philosophySection}>
           <div className="container">
             <div className={styles.philosophyBox}>
-              <span className={styles.aiBadge}>HUMAN CONCIERGE &bull; REAL EXPERIENCE</span>
+              <span className={styles.aiBadge}>REAL PLANNERS &bull; REAL EXPERIENCE</span>
               <h3 className={styles.philosophyTitle}>
                 &ldquo;There are plenty of options out there. And while AI can give you a list, it doesn&apos;t always know what you actually need.&rdquo;
               </h3>

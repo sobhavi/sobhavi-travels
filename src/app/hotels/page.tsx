@@ -199,7 +199,7 @@ export default function HotelsPage() {
                       textAlign: 'center'
                     }}
                   >
-                    💬 WhatsApp Hospitality Concierge (+91 74069 94752)
+                    💬 Chat on WhatsApp (+91 74069 94752)
                   </a>
                 </div>
 
@@ -304,7 +304,7 @@ export default function HotelsPage() {
                 Luxury Hotels & Heritage Stays: The Insider Guide to Booking 5-Star Accommodations
               </h2>
               <p className={styles.articleLead}>
-                Booking a luxury hotel through generic discount portals often results in base inventory rooms overlooking parking lots, non-refundable booking catches, and expensive a-la-carte dining bills. Discover how bespoke hospitality concierge elevates your stay.
+                Booking a luxury hotel through generic discount portals often results in base inventory rooms overlooking parking lots, non-refundable booking catches, and expensive a-la-carte dining bills. Discover how our dedicated hotel booking team elevates your stay.
               </p>
             </div>
 
@@ -378,7 +378,7 @@ export default function HotelsPage() {
               <span className={styles.bannerBadge}>DIRECT 5-STAR PARTNER RATES</span>
               <h2 className={styles.bannerTitle}>Ready to Reserve a 5-Star Luxury Stay?</h2>
               <p className={styles.bannerDesc}>
-                Whether you need a royal palace suite in Rajasthan, an overwater villa in the Maldives, or a secluded chalet in the Himalayas — our hotel concierge secures the best corporate rates.
+                Whether you need a royal palace suite in Rajasthan, an overwater villa in the Maldives, or a secluded chalet in the Himalayas — our hotel team secures the best available rates.
               </p>
 
               <div className={styles.bannerButtons}>
@@ -392,7 +392,7 @@ export default function HotelsPage() {
                   rel="noopener noreferrer"
                   className={styles.bannerWhatsAppBtn}
                 >
-                  <span>WhatsApp Hotel Concierge (+917406994752)</span>
+                  <span>Chat on WhatsApp (+917406994752)</span>
                 </a>
               </div>
             </div>

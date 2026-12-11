@@ -47,7 +47,7 @@ export default async function BlogHub() {
                 rel="noopener noreferrer"
                 className="btn-outline"
               >
-                WhatsApp Concierge
+                Chat on WhatsApp
               </a>
             </div>
           </div>

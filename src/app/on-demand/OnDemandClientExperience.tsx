@@ -157,7 +157,7 @@ export default function OnDemandClientExperience() {
                 className={styles.btnOutline}
               >
                 <MessageCircle size={18} />
-                <span>WhatsApp Concierge</span>
+                <span>Chat on WhatsApp</span>
               </a>
             </div>
           </div>
@@ -194,7 +194,7 @@ export default function OnDemandClientExperience() {
               <div className={styles.stepNum}>03</div>
               <h3 className={styles.stepTitle}>Effortless Journey & 24/7 Care</h3>
               <p className={styles.stepDesc}>
-                You travel with total peace of mind. Your personal Sobhavi concierge remains on standby around the clock to accommodate changes and ensure perfection.
+                You travel with total peace of mind. Your dedicated travel planner remains on standby around the clock to accommodate changes and ensure perfection.
               </p>
             </div>
           </div>
