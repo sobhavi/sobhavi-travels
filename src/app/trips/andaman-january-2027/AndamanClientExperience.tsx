@@ -57,7 +57,7 @@ export default function AndamanClientExperience() {
           destination: "Andaman Women-Only Group Trip (23-28 Jan 2027)",
           travellers: formData.travellers,
           duration: "5 Nights / 6 Days",
-          specialRequirements: `Departure City: ${formData.city || "Not specified"}. Selected: Advance Seat Booking ₹5,000 via UPI QR. Early Bird Total: ₹33,299/-.`,
+          specialRequirements: `Departure City: ${formData.city || "Not specified"}. Selected: Advance Seat Booking ₹5,000 via UPI QR. Final Release Total: ₹34,699/- (Incl. GST).`,
           experience: "Women-Only Strangers Trip"
         })
       });
@@ -175,11 +175,11 @@ export default function AndamanClientExperience() {
     },
     {
       q: "Are flights or extra GST/TCS charged separately?",
-      a: "Our price (currently ₹33,299/- until 15th December 2026) is 100% all-inclusive of GST—zero surprise taxes at checkout. Flights to and from Port Blair (IXZ) are not included so you can fly from your home city; we advise you on the best arrival/departure windows before booking."
+      a: "Our current price (₹34,699/- till the last 3 slots fill) is 100% all-inclusive of GST—zero surprise taxes at checkout. Flights to and from Port Blair (IXZ) are not included so you can fly from your home city; we advise you on the best arrival/departure windows before booking."
     },
     {
       q: "How do the price tiers and booking deposit work?",
-      a: "Prices step up automatically as each deadline passes: ₹31,699/- (closed 30 Nov), ₹33,299/- (active until 15 Dec 2026), and ₹34,699/- till the last slots fill. You can lock your spot today with a ₹5,000 advance via UPI, with the remaining balance due before departure."
+      a: "Prices step up automatically as each deadline passes: ₹31,699/- (closed 30 Nov), ₹33,299/- (closed 15 Dec 2026), and ₹34,699/- till the last 3 slots fill. You can lock your spot today with a ₹5,000 advance via UPI, with the remaining ₹29,699 due before departure."
     }
   ];
 
@@ -228,13 +228,13 @@ export default function AndamanClientExperience() {
               <span className={styles.heroWhisperDot}>•</span>
               <span>
                 Today&apos;s Fare:{" "}
-                <span className={styles.heroWhisperPriceRed}>₹33,299/-</span>
+                <span className={styles.heroWhisperPriceRed}>₹34,699/-</span>
                 <span className={styles.heroWhisperGst}>(Incl. GST)</span>
               </span>
               <span className={styles.heroWhisperDot}>•</span>
               <span className={styles.heroWhisperSlots}>
                 <span className={styles.pulseDot} />
-                <span>6/10 Filled · Last 4 Left</span>
+                <span>7/10 Filled · Last 3 Left</span>
               </span>
             </div>
 
@@ -541,7 +541,7 @@ export default function AndamanClientExperience() {
           </div>
         </section>
 
-        {/* 6. HOLIDAY HABITS · ISLAND PASS (TIERED FARE WINDOWS + 6/10 SISTERHOOD CIRCLE) */}
+        {/* 6. HOLIDAY HABITS · ISLAND PASS (TIERED FARE WINDOWS + 7/10 SISTERHOOD CIRCLE) */}
         <section className={styles.ticketSection}>
           <div className={styles.ticketContainer}>
             <div className={styles.ticketLeft}>
@@ -576,42 +576,42 @@ export default function AndamanClientExperience() {
                     <span className={styles.fareClosedTag}>Window Passed</span>
                   </div>
 
-                  {/* Tier 2: Active Red Highlight */}
-                  <div className={styles.fareStampActive}>
-                    <span className={styles.fareBadgeActive}>★ Today&apos;s Active Fare</span>
-                    <div className={styles.fareDateActive}>Before 15th December</div>
-                    <div className={styles.farePriceActiveRed}>₹33,299/-</div>
-                    <div className={styles.fareSubActiveRed}>Incl. GST · Save ₹1,400</div>
+                  {/* Tier 2: Scratched out (15th Dec passed) */}
+                  <div className={styles.fareStampClosed}>
+                    <div className={styles.fareBadgeClosed}>Closed Window</div>
+                    <div className={styles.fareDateClosed}>Before 15th December</div>
+                    <div className={styles.farePriceClosed}>₹33,299/-</div>
+                    <span className={styles.fareClosedTag}>Window Passed</span>
                   </div>
 
-                  {/* Tier 3: Till Slots Last */}
-                  <div className={styles.fareStampFinal}>
-                    <div className={styles.fareBadgeFinal}>Final Release</div>
-                    <div className={styles.fareDateFinal}>Till Slots Last</div>
-                    <div className={styles.farePriceFinal}>₹34,699/-</div>
-                    <div className={styles.fareSubFinal}>After 15 Dec · Incl. GST</div>
+                  {/* Tier 3: Active Final Release in Bold Red */}
+                  <div className={styles.fareStampActive}>
+                    <span className={styles.fareBadgeActive}>★ Today&apos;s Active Fare</span>
+                    <div className={styles.fareDateActive}>Till Slots Last</div>
+                    <div className={styles.farePriceActiveRed}>₹34,699/-</div>
+                    <div className={styles.fareSubActiveRed}>Incl. GST · Final 3 Slots</div>
                   </div>
                 </div>
               </div>
 
-              {/* Sisterhood Circle Manifest (6/10 Filled · Last 4 Left) */}
+              {/* Sisterhood Circle Manifest (7/10 Filled · Last 3 Left) */}
               <div className={styles.sisterhoodBox}>
                 <div className={styles.sisterhoodHeader}>
                   <div>
                     <div className={styles.sisterhoodEyebrow}>THE SISTERHOOD CIRCLE</div>
-                    <div className={styles.sisterhoodTitle}>6/10 Slots Filled — Last 4 Spots Left</div>
+                    <div className={styles.sisterhoodTitle}>7/10 Slots Filled — Last 3 Spots Left</div>
                   </div>
-                  <span className={styles.sisterSpotsPill}>🔥 4 Spots Open</span>
+                  <span className={styles.sisterSpotsPill}>🔥 3 Spots Open</span>
                 </div>
 
                 <div className={styles.sisterhoodRow}>
-                  {[1, 2, 3, 4, 5, 6].map((num) => (
+                  {[1, 2, 3, 4, 5, 6, 7].map((num) => (
                     <div key={`filled-${num}`} className={styles.sisterAvatarFilled} title={`Sister #${num} Confirmed`}>
                       <span>✓</span>
                       <span>S{num}</span>
                     </div>
                   ))}
-                  {[7, 8, 9, 10].map((num) => (
+                  {[8, 9, 10].map((num) => (
                     <button
                       key={`open-${num}`}
                       type="button"
@@ -628,7 +628,7 @@ export default function AndamanClientExperience() {
                 </div>
 
                 <div className={styles.sisterhoodFoot}>
-                  Lock your spot today with <strong>₹5,000 advance</strong> via UPI (remaining ₹28,299 before departure).
+                  Lock your spot today with <strong>₹5,000 advance</strong> via UPI (remaining ₹29,699 before departure).
                 </div>
               </div>
 
@@ -645,7 +645,7 @@ export default function AndamanClientExperience() {
                   <span>Reserve Your Seat (₹5,000)</span>
                 </button>
                 <a
-                  href={getWaLink("Hello Holiday Habits! I want to book 1 of the last 4 spots (INR 33,299 incl. GST) for the Andaman Women-Only Trip.")}
+                  href={getWaLink("Hello Holiday Habits! I want to book 1 of the last 3 spots (INR 34,699 incl. GST) for the Andaman Women-Only Trip.")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.secondaryWaBtn}
@@ -810,7 +810,7 @@ export default function AndamanClientExperience() {
                     ANDAMAN · WOMEN ONLY (23–28 JAN 2027)
                   </div>
                   <h3 style={{ fontSize: "clamp(1.25rem, 4vw, 1.5rem)", color: "#1c1917", marginTop: "4px", marginBottom: "16px", lineHeight: "1.25" }}>
-                    Reserve Your Spot · ₹33,299/- <span style={{ fontSize: "0.78rem", color: "#059669", fontWeight: 700 }}>(Incl. GST)</span>
+                    Reserve Your Spot · ₹34,699/- <span style={{ fontSize: "0.78rem", color: "#059669", fontWeight: 700 }}>(Incl. GST)</span>
                   </h3>
 
                   <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
@@ -920,7 +920,7 @@ export default function AndamanClientExperience() {
                     }}>
                       <div>
                         <strong>Advance to Book Seat:</strong>
-                        <div style={{ fontSize: "0.75rem", color: "#78716c" }}>Remaining ₹28,299 before departure</div>
+                        <div style={{ fontSize: "0.75rem", color: "#78716c" }}>Remaining ₹29,699 before departure</div>
                       </div>
                       <div style={{ fontSize: "1.15rem", fontWeight: "800", color: "#b8972e", whiteSpace: "nowrap" }}>
                         ₹5,000

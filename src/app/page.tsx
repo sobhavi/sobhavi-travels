@@ -564,8 +564,8 @@ export default function Home() {
                   </p>
                   <div className={styles.tripFooterRow}>
                     <div className={styles.tripPriceBox}>
-                      <span className={styles.tripPriceLabel}>Incl. GST · 6/10 Filled</span>
-                      <span className={styles.tripPriceValue}>INR 33,299/-</span>
+                      <span className={styles.tripPriceLabel}>Incl. GST · 7/10 Filled</span>
+                      <span className={styles.tripPriceValue}>INR 34,699/-</span>
                     </div>
                     <span className={styles.tripCtaPill}>
                       View Itinerary &rarr;

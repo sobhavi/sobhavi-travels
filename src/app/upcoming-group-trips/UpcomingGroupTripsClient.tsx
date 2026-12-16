@@ -31,7 +31,7 @@ const UPCOMING_TRIPS = [
     groupType: "Women Only · Solo Explorers",
     route: "Port Blair → Havelock → Neil Island → Port Blair",
     image: "/images/trips/andaman/hero-radhanagar.jpg",
-    earlyBirdPrice: "INR 33,299/-",
+    earlyBirdPrice: "INR 34,699/-",
     highlights: [
       "Historic Cellular Jail & Corbyn's Cove Beach",
       "Premium Catamaran cruise to Havelock Island",
@@ -209,7 +209,7 @@ export default function UpcomingGroupTripsClient() {
 
                   <div className={styles.tripFooterRow}>
                     <div className={styles.priceCol}>
-                      <span className={styles.priceLabel}>Early Bird Rate</span>
+                      <span className={styles.priceLabel}>Final Release (Incl. GST) · 7/10 Filled</span>
                       <span className={styles.priceValue}>{trip.earlyBirdPrice}</span>
                     </div>
 

@@ -85,7 +85,7 @@ export default function AndamanTripPage() {
     },
     "offers": {
       "@type": "Offer",
-      "price": "33299",
+      "price": "34699",
       "priceCurrency": "INR",
       "priceValidUntil": "2027-01-20",
       "availability": "https://schema.org/InStock",
