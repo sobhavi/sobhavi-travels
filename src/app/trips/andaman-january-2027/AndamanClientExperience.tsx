@@ -179,7 +179,7 @@ export default function AndamanClientExperience() {
     },
     {
       q: "How do the price tiers and booking deposit work?",
-      a: "Prices step up automatically as each deadline passes: ₹31,699/- (closed 30 Nov), ₹33,299/- (closed 15 Dec 2026), and ₹34,699/- till the last 3 slots fill. You can lock your spot today with a ₹5,000 advance via UPI, with the remaining ₹29,699 due before departure."
+      a: "Prices step up automatically as each deadline passes: ₹31,699/- (closed 30 Nov), ₹33,299/- (closed 15 Dec 2026), and ₹34,699/- till the last 3 slots fill. Lock your spot today with ₹5,000 advance and remaining ₹29,699 by 20th December 2026."
     }
   ];
 
@@ -592,6 +592,9 @@ export default function AndamanClientExperience() {
                     <div className={styles.fareSubActiveRed}>Incl. GST · Final 3 Slots</div>
                   </div>
                 </div>
+                <div style={{ marginTop: "10px", fontSize: "0.84rem", fontWeight: 700, color: "#44403c" }}>
+                  Lock your spot today with <span style={{ color: "#b8972e" }}>₹5,000 advance</span> and remaining by <span style={{ color: "#dc2626" }}>20th December</span>.
+                </div>
               </div>
 
               {/* Sisterhood Circle Manifest (7/10 Filled · Last 3 Left) */}
@@ -628,7 +631,7 @@ export default function AndamanClientExperience() {
                 </div>
 
                 <div className={styles.sisterhoodFoot}>
-                  Lock your spot today with <strong>₹5,000 advance</strong> via UPI (remaining ₹29,699 before departure).
+                  Lock your spot today with <strong>₹5,000 advance</strong> and remaining (₹29,699) by <strong>20th December</strong>.
                 </div>
               </div>
 
@@ -920,7 +923,7 @@ export default function AndamanClientExperience() {
                     }}>
                       <div>
                         <strong>Advance to Book Seat:</strong>
-                        <div style={{ fontSize: "0.75rem", color: "#78716c" }}>Remaining ₹29,699 before departure</div>
+                        <div style={{ fontSize: "0.75rem", color: "#78716c" }}>Remaining ₹29,699 by 20th December</div>
                       </div>
                       <div style={{ fontSize: "1.15rem", fontWeight: "800", color: "#b8972e", whiteSpace: "nowrap" }}>
                         ₹5,000
